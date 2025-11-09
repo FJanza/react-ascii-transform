@@ -1,4 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎨 react-ascii-transform
+
+This repository showcases two versatile React components for transforming visual media into dynamic, low-fidelity ASCII art. It's perfect for adding a nostalgic, retro, or stylized visual effect to your React application.
+
+## ✨ Features
+
+- <ImageToAscii />: A component that takes an image (via a URL or a file input) and instantly renders it as a detailed, colored, or monochrome ASCII representation.
+- <VideoToAscii />: A component that processes a video stream in real-time and converts each frame into ASCII art, creating a unique, animated, retro video experience.
+
+## 🚀 Technologies Used
+
+- React: For building the user interface.
+- Canvas API: Used for image manipulation and frame processing.
+- JavaScript/TypeScript: The core logic for calculating and rendering ASCII characters based on pixel luminosity.
+
+## 💡 Why Use It?
+
+- Unique Visuals: Easily implement a distinct, eye-catching aesthetic.
+- Educational: Provides a great example of low-level image processing within a modern framework.
+- Performant: Optimized for real-time video transformation, offering a smooth experience.
+
+---
+
+## Getting Started
+
+First, run the development server:
+
+# 🎨 react-ascii-transform
+
+This repository showcases two versatile React components for transforming visual media into dynamic, low-fidelity ASCII art. It's perfect for adding a nostalgic, retro, or stylized visual effect to your React application.
+
+## ✨ Features
+
+- <ImageToAscii />: A component that takes an image (via a URL or a file input) and instantly renders it as a detailed, colored, or monochrome ASCII representation.
+- <VideoToAscii />: A component that processes a video stream in real-time and converts each frame into ASCII art, creating a unique, animated, retro video experience.
+
+## 🚀 Technologies Used
+
+- React: For building the user interface.
+- Canvas API: Used for image manipulation and frame processing.
+- JavaScript/TypeScript: The core logic for calculating and rendering ASCII characters based on pixel luminosity.
+
+## 💡 Why Use It?
+
+- Unique Visuals: Easily implement a distinct, eye-catching aesthetic.
+- Educational: Provides a great example of low-level image processing within a modern framework.
+- Performant: Optimized for real-time video transformation, offering a smooth experience.
+
+---
 
 ## Getting Started
 

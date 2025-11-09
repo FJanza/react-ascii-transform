@@ -13,7 +13,7 @@ export const toAscii = (
   height: number,
   width: number,
   cellSize: number,
-  imgData: ImageDataArray,
+  imgData: Uint8ClampedArray,
   brightnessThreshold: number
 ) => {
   let output = "";
