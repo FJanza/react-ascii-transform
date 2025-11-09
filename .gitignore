@@ -10,8 +10,9 @@
 !.yarn/releases
 !.yarn/versions
 
-#videos
-.mp4
+# videos
+public/videos/*.mp4
+*.mp4
 
 # testing
 /coverage
