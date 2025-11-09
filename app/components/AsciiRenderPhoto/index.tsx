@@ -3,7 +3,7 @@ import {useEffect, useRef, useState} from "react";
 import {AsciiRendererProps} from "./types";
 import {toAscii} from "@/app/utils/ascii";
 
-export default function AsciiRenderer({
+export default function AsciiRendererPhoto({
   src,
   width,
   cellSize = 4,
