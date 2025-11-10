@@ -2,6 +2,7 @@
 import {useState} from "react";
 import AsciiRendererVideo from "./components/AsciiRenderVideo";
 import ConfigurationBoard from "./components/ConfigurationBoard";
+import {VIDEOS_ARRAY_OBJ} from "./helpers/constants";
 
 export default function Home() {
   const [width, setWidth] = useState<number>(1080);
@@ -9,8 +10,9 @@ export default function Home() {
   const [brightnessThreshold, setBrightnessThreshold] = useState(0.8);
   const [cellSize, setCellSize] = useState<number>(6);
   const [paused, setPaused] = useState<boolean>(true);
-  const [selectedVideo, setSelectedVideo] =
-    useState<string>("/videos/test.mp4");
+  const [selectedVideo, setSelectedVideo] = useState<string>(
+    VIDEOS_ARRAY_OBJ[0].src
+  );
   // intervalo en ms calculado a partir de FPS (aseguramos al menos 1ms)
   const frameIntervalMs = Math.max(1, Math.round(1000 / fps));
 

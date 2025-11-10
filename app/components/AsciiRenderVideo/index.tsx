@@ -1,6 +1,6 @@
 "use client";
 import {toAscii} from "@/app/utils/ascii";
-import React, {useEffect, useRef, useState} from "react";
+import {useEffect, useRef, useState} from "react";
 import {AsciiRendererVideoProps} from "./types";
 
 export default function AsciiRendererVideo({
@@ -19,17 +19,14 @@ export default function AsciiRendererVideo({
   const [internalBrightnessThreshold, setInternalBrightnessThreshold] =
     useState(brightnessThreshold);
 
-  // Ref para evitar re-render del efecto principal
   const brightnessRef = useRef(brightnessThreshold);
-  // Mantener el ref sincronizado con el estado interno de brillo o con la prop si está definida
+
   useEffect(() => {
     brightnessRef.current = internalBrightnessThreshold ?? brightnessThreshold;
   }, [internalBrightnessThreshold, brightnessThreshold]);
 
-  // Si el prop `brightnessThreshold` cambia desde el padre, sincronizamos el estado interno
   useEffect(() => {
     if (brightnessThreshold !== undefined) {
-      // Actualizar de forma asíncrona para evitar renders encadenados detectados por el linter
       if (brightnessThreshold !== internalBrightnessThreshold) {
         setTimeout(
           () => setInternalBrightnessThreshold(brightnessThreshold),
