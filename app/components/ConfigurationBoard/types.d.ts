@@ -12,5 +12,7 @@ export interface ConfigurationBoardProps {
   setPaused: React.Dispatch<React.SetStateAction<boolean>>;
   selectedVideo: string;
   setSelectedVideo: React.Dispatch<React.SetStateAction<string>>;
+  volume: number;
+  setVolume: React.Dispatch<React.SetStateAction<number>>;
   className: string;
 }

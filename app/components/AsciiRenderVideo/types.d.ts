@@ -6,4 +6,5 @@ export interface AsciiRendererVideoProps {
   frameInterval?: number; // ms
   paused?: boolean;
   dev?: boolean;
+  audioLevel?: number;
 }

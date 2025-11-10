@@ -11,6 +11,7 @@ export default function AsciiRendererVideo({
   frameInterval = 100,
   paused,
   dev = false,
+  audioLevel = 1,
 }: AsciiRendererVideoProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -54,6 +55,11 @@ export default function AsciiRendererVideo({
         // (por ejemplo: cuando se cambia `width` antes de que cargue metadata)
         setAscii("");
         return;
+      }
+
+      // Establecer el volumen del video según audioLevel
+      if (video.volume !== audioLevel) {
+        video.volume = Math.max(0, Math.min(1, audioLevel));
       }
 
       const finalWidth = width || video.videoWidth;
@@ -110,7 +116,7 @@ export default function AsciiRendererVideo({
       video.removeEventListener("pause", stopCapture);
       video.removeEventListener("ended", stopCapture);
     };
-  }, [width, cellSize, frameInterval]);
+  }, [width, cellSize, frameInterval, audioLevel]);
 
   // Permitir controlar la pausa/reproducción desde el padre mediante la prop `paused`
   useEffect(() => {

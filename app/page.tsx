@@ -13,6 +13,7 @@ export default function Home() {
   const [selectedVideo, setSelectedVideo] = useState<string>(
     VIDEOS_ARRAY_OBJ[0].src
   );
+  const [volume, setVolume] = useState<number>(1);
   // intervalo en ms calculado a partir de FPS (aseguramos al menos 1ms)
   const frameIntervalMs = Math.max(1, Math.round(1000 / fps));
 
@@ -25,6 +26,7 @@ export default function Home() {
         frameInterval={frameIntervalMs} // intervalo calculado desde FPS
         width={width}
         paused={paused}
+        audioLevel={volume}
       />
       <ConfigurationBoard
         className="absolute top-5 right-5"
@@ -41,6 +43,8 @@ export default function Home() {
         setPaused={setPaused}
         selectedVideo={selectedVideo}
         setSelectedVideo={setSelectedVideo}
+        volume={volume}
+        setVolume={setVolume}
       />
     </div>
   );
